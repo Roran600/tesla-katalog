@@ -16,7 +16,7 @@ keywords:
 item_count: 703
 ---
 
-Katalog součástek - integrované obvody - náhrada stránek io.freehosting.cz a io1.freehosting.cz a jejich doplnění
+Katalog součástek - integrované obvody 
 
 [Prejsť na samostatný zoznam 58 puzdier IO]({{< relref "/docs/integrovane-obvody/puzdra" >}}) — puzdrá nie sú typy súčiastok.
 
